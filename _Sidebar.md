@@ -10,5 +10,6 @@
 * [_heads.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki/heads.yml)
 * [_themes.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki/themes.yml)
 ### Support
+* [FAQ](https://github.com/Drawethree/PRO-BuildBattle/wiki)
 ### For Developers
 * [Developer API](https://github.com/Drawethree/PRO-BuildBattle/wiki)
