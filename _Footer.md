@@ -1,1 +1,1 @@
-© 2019 PRO BuildBattle | Created by Drawethree
+© 2019 [PRO BuildBattle](https://www.spigotmc.org/resources/must-have-%E2%AD%90pro%E2%AD%90-buildbattle-the-best-buildbattle-minigame-on-the-market-1-8-8-1-14-x.49587/) | Created by [Drawethree](https://www.spigotmc.org/members/drawethree.65005/)
