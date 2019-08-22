@@ -3,7 +3,7 @@
 * [Home](https://github.com/Drawethree/PRO-BuildBattle/wiki)
 * [Setup](https://github.com/Drawethree/PRO-BuildBattle/wiki/Setup)
 * [Commands & Permissions](https://github.com/Drawethree/PRO-BuildBattle/wiki/Commands-&-Permissions)
-* [Downloadable Content](https://github.com/Drawethree/PRO-BuildBattle/wiki/Commands-&-Permissions)
+* [Downloadable Content](https://github.com/Drawethree/PRO-BuildBattle/wiki/Downloadable-Content)
 ### Default Files
 * [_config.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki/config.yml)
 * [_translates.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki/translates.yml)
