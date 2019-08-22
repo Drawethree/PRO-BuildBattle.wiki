@@ -7,7 +7,7 @@
 * _No other required **dependencies**!_
 * _This plugin will work only on servers with **Java 8** and above!_
 # Arena Setup:
-Arena settuping is **trivial** for each arena. If you want to setup arena _game length_ and other variables such as _MySQL_, _BungeeCord_, check out _config.yml_ ! If you want to edit _Themes_, check out _themes.yml_ !
+Arena settuping is **trivial** for each arena. If you want to setup arena _game length_ and other variables such as _MySQL_, _BungeeCord_, check out _config.yml_ ! If you want to edit _Themes_, check out _themes.yml_!
 
 * Create arena with **/bb create <name> <solo/team>**
 * Set arena lobby location with **/bb setlobby <name>**
