@@ -13,4 +13,4 @@
 ### Support
 * [FAQ](https://github.com/Drawethree/PRO-BuildBattle/wiki/Frequently-Asked-Questions)
 ### For Developers
-* [Developer API](https://github.com/Drawethree/PRO-BuildBattle/wiki)
+* [Developer API](https://github.com/Drawethree/PRO-BuildBattle/Developer-API)
