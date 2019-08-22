@@ -5,10 +5,10 @@
 * [Commands & Permissions](https://github.com/Drawethree/PRO-BuildBattle/wiki)
 * [Tutorials](https://github.com/Drawethree/PRO-BuildBattle/wiki)
 ### Default Files
-* [_config.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki)
-* [_translates.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki)
-* [_heads.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki)
-* [_themes.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki)
+* [_config.yml_](https://github.com/Drawethree/PRO-BuildBattle/config.yml)
+* [_translates.yml_](https://github.com/Drawethree/PRO-BuildBattle/translates.yml)
+* [_heads.yml_](https://github.com/Drawethree/PRO-BuildBattle/heads.yml)
+* [_themes.yml_](https://github.com/Drawethree/PRO-BuildBattle/themes.yml)
 ### Support
 ### For Developers
 * [Developer API](https://github.com/Drawethree/PRO-BuildBattle/wiki)
