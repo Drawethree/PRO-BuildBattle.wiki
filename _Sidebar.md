@@ -5,6 +5,7 @@
 * [Commands & Permissions](https://github.com/Drawethree/PRO-BuildBattle/wiki/Commands-&-Permissions)
 * [Leaderboards](https://github.com/Drawethree/PRO-BuildBattle/wiki/Leaderboards)
 * [Placeholders](https://github.com/Drawethree/PRO-BuildBattle/wiki/Placeholders)
+* [Tutorials](https://github.com/Drawethree/PRO-BuildBattle/wiki/Tutorials)
 * [Downloadable Content](https://github.com/Drawethree/PRO-BuildBattle/wiki/Downloadable-Content)
 ### Default Files
 * [_config.yml_](https://github.com/Drawethree/PRO-BuildBattle/wiki/config.yml)
