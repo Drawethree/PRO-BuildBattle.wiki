@@ -9,11 +9,11 @@
 # Arena Setup:
 Arena settuping is **trivial** for each arena. If you want to setup arena _game length_ and other variables such as _MySQL_, _BungeeCord_, check out _config.yml_ ! If you want to edit _Themes_, check out _themes.yml_!
 
-* Create arena with **/bb create <name> <solo/team>**
-* Set arena lobby location with **/bb setlobby <name>**
+* Create arena with **/bb create <arena_name> <solo/team>**
+* Set arena lobby location with **/bb setlobby <arena_name>**
 * Give yourself a Plot Selection Wand by **/bb pos** for plot selection
-* Create as many build plots as you want with **/bb addplot <name>**
-* If you made a mistake with adding build plots, simply do **/bb delplot <name>**
+* Create as many build plots as you want with **/bb addplot <arena_name>**
+* If you made a mistake with adding build plots, simply do **/bb delplot <arena_name>**
 * _(Optional)_ Create **arena sign(s)** like this:
 
 1. [bb]
