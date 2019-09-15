@@ -25,4 +25,9 @@ Arena settuping is **trivial** for each arena. If you want to setup arena _game 
 1. autojoin
 1. _(Optional)_ <solo/team>
 
+* _(Optional)_ If you want to create **Spectate sign(s)**, create them like this:
+1. [bb]
+1. spectate
+1. <arena_name>
+
 * Just for safety, **reload** plugin by doing **/bb reload**
