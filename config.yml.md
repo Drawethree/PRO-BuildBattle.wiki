@@ -54,19 +54,25 @@ rewards:
   # Individual reward settings
   PointsAPI:
     enabled: false
-    first_place: 50
-    second_place: 25
-    third_place: 10
+    placement:
+      '1': 50
+      '2': 30
+      '3': 10
   Vault:
     enabled: false
-    first_place: 50
-    second_place: 25
-    third_place: 10
+    placement:
+      '1': 50
+      '2': 30
+      '3': 10
   Command:
     enabled: false
-    first_place: 'give %player% 264 3'
-    second_place: 'give %player% 264 2'
-    third_place: 'give %player% 264 1'
+    placement:
+      '1':
+        - give %player% diamond 3
+      '2':
+        - give %player% diamond 2
+      '3':
+        - give %player% diamond 1
 # ------------------------------ #
 #    Auto restarting server
 # ------------------------------ #
