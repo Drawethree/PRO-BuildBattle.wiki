@@ -4,7 +4,7 @@
 # ------------------------------------ #
 
 # Plugin's prefix
-prefix: &8[&eBuildBattlePro&8]&r
+prefix: "&8[&eBuildBattlePro&8]&r "
 # ---------------------------------- #
 #     Player statistics settings
 # ---------------------------------- #
@@ -28,15 +28,15 @@ mysql:
 #    BungeeCord Settings
 # --------------------------- #
 bungeecord:
-# Are we using bungee ?
-use_bungee: false
-# List of servers where player will be after game teleported. Random 1 is picked.
-fallback_servers:
-- lobby1
-# Should players be automatically connected to first empty arena on server ?
-auto_join_players: true
-# Should BuildBattlePro change automatically server's MOTD ?
-change_motd: false
+  # Are we using bungee ?
+  use_bungee: false
+  # List of servers where player will be after game teleported. Random 1 is picked.
+  fallback_servers:
+    - lobby1
+  # Should players be automatically connected to first empty arena on server ?
+  auto_join_players: true
+  # Should BuildBattlePro change automatically server's MOTD ?
+  change_motd: false
 #---------------------------- #
 #    Settings for parties
 #---------------------------- #
@@ -55,34 +55,34 @@ rewards:
   PointsAPI:
     enabled: false
     placement:
-      '1': 50
-      '2': 30
-      '3': 10
+      1: 50
+      2: 25
+      3: 10
   Vault:
     enabled: false
     placement:
-      '1': 50
-      '2': 30
-      '3': 10
+      1: 50
+      2: 25
+      3: 10
   Command:
     enabled: false
     placement:
-      '1':
-        - give %player% diamond 3
-      '2':
-        - give %player% diamond 2
-      '3':
-        - give %player% diamond 1
+      1:
+        - 'give %player% diamond 3'
+      2:
+        - 'give %player% diamond 2'
+      3:
+        - 'give %player% diamond 1'
 # ------------------------------ #
 #    Auto restarting server
 # ------------------------------ #
 auto-restart:
   # Should auto-restarting be enabled ?
   enabled: false
-  # After how many games (in total) would server automatically restart ?
+  # After how many games (in total) should server automatically restart ?
   games-needed: 10
   # What command should be executed to restart the server ?
-  restart-command: stop
+  restart-command: "stop"
 # ------------------------ #
 #     Arena Settings
 # ------------------------ #
@@ -101,6 +101,8 @@ arena:
     themeVotingTime: 15
     # From how many votes they can choose from ?
     themesToVote: 5
+    # Should super votes be enabled ?
+    super_votes_enabled: true
   # Fair voting settings
   # If player has given only negative votes, his votes will be marked as 'OK'
   fair_vote:
@@ -109,13 +111,13 @@ arena:
   # After how many seconds in the end should game restart ?
   endTime: 10
   # Default ground floor material of plots
-  default_floor: WOOD:2
+  default_floor: "WOOD:2"
   # Should players in arena chat only between themselves ?
   arena_chat: true
-  # Should players be automatically joined to spectate when arena is in progress ?
-  auto_join_spectate: true
   # Should chat in team mode be enabled ?
   team_chat: true
+  # Should players be automatically joined to spectate when arena is in progress ?
+  auto_join_spectate: true
   # When player overcome his record, should he receive notification message about that ?
   announce_new_most_points: true
   # Should the block behind join signs change depending on the current game state ?
@@ -125,8 +127,7 @@ arena:
   # Should scoreboard in main lobby be enabled ?
   show_main_lobby_scoreboard: true
   # Should build reports be enabled ?
-  # Note: From version 4.7 report features are under maintenance
-  enable_reports: false
+  enable_reports: true
   # When player votes for a plot, should he see his vote in subtitle ?
   show_vote_in_subtitle: true
   # Should grass, pumpkin and melons automatically grow to the max level ?
@@ -137,12 +138,10 @@ arena:
   restrict_only_player_Y_movement: false
   # Should players after game stay in arena to play another game ?
   remove_players_after_game: true
-  # Should option 'Clear Plot' be enabled in Plot Options ?
-  enable_clear_plot_option: true
   # List of all end commands that will be executed when game has ended.
   # Supports placeholder %winner% for game winner / winning team
   end_commands:
-  - eco give %winner% 100
+    - "eco give %winner% 100"
   # In-game plot options. Should they be enabled ?
   plot_options:
     heads: true
@@ -165,16 +164,18 @@ arena:
     refresh_time: 0.5
   # Winner fireworks effect
   win_fireworks:
+    # Enable winning fireworks?
+    enabled: true
     # How many times should fireworks be fired ?
     firework_waves: 3
     # How many fireworks per corner of plot should be fired ?
     amount_per_corner: 5
   # List of all allowed commands that players are able to use while in-game
   allowed_commands:
-   - bb
-   - buildbattle
+    - bb
+    - buildbattle
   # List of all blocks that players are unable to place
-  restriced_blocks:
+  restricted_blocks:
     - BEDROCK
 # ---------------------------------------- #
 #       Change Floor NPC Settings
@@ -187,7 +188,7 @@ main_lobby:
 # Should players be teleported on join to the main lobby ?
 teleport_to_main_lobby_on_join: false
 # Period of refreshing the leaderboards in minutes
-leaderboards_refresh_time: 60
+leaderboards_refresh_time: 10
 # --------------------------------- #
 #     Plugin Loading Settings
 # --------------------------------- #
@@ -196,4 +197,23 @@ plugin_loading:
   load_plugin_later: false
   # After how many seconds will plugin load
   load_after: 10
+# --------------------------------- #
+#     Main Command Settings
+# --------------------------------- #
+main_command:
+  name: "buildbattle"
+  description: "Main BuildBattle command"
+  aliases:
+    - "bb"
+    - "bbpro"
+    - "buildbattlepro"
+# --------------------------------- #
+#     Set Theme Command Settings
+# --------------------------------- #
+set_theme_command:
+  name: "settheme"
+  description: "Settheme command for BuildBattle"
+  aliases:
+    - "themeset"
+
 ```
